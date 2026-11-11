@@ -544,6 +544,7 @@ preset_keyboards:
       label_symbol: ' '
       long_click: shift_L
       swipe_down: menu
+      swipe_up: ctrl_L
       width: 15
     - click: z
       long_click: '*'
@@ -730,6 +731,7 @@ preset_keyboards:
       label_symbol: ' '
       long_click: shift_L
       swipe_down: menu
+      swipe_up: ctrl_L
       width: 15
     - click: z
       long_click: '*'
@@ -931,6 +933,7 @@ preset_keyboards:
       label_symbol: ' '
       long_click: shift_L
       swipe_down: menu
+      swipe_up: ctrl_L
       width: 15
     - click: z
       long_click: '*'
@@ -1092,6 +1095,7 @@ preset_keyboards:
       label_symbol: ' '
       long_click: shift_L
       swipe_down: menu
+      swipe_up: ctrl_L
       width: 15
     - click: z
       long_click: '*'

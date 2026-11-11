@@ -618,7 +618,7 @@ let base = {
         { click = "k", long_click = "(", swipe_up = "(", swipe_down = "emoji_window" },
         { click = "l", long_click = ")", swipe_up = ")", swipe_down = "{hint_switch}{symbol_switch}" },
         { width = 5 },
-        { click = "shift_L", label_symbol = " ", long_click = "shift_L", double_click = "shift_L2", composing = "escape", swipe_down = "menu", width = 15, hilited_key_back_color = "background_enter" },
+        { click = "shift_L", label_symbol = " ", long_click = "shift_L", double_click = "shift_L2", composing = "escape", swipe_down = "menu", swipe_up = "ctrl_L", width = 15, hilited_key_back_color = "background_enter" },
         { click = "z", long_click = "*", swipe_up = "*" },
         { click = "x", long_click = "\"", swipe_up = "\"", swipe_down = "cut" },
         { click = "c", long_click = "'", swipe_up = "'", swipe_down = "copy" },
