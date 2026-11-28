@@ -469,36 +469,43 @@ preset_keyboards:
     keys:
     - click: q
       long_click: '`'
-      swipe_down: home
+      swipe_down: '1'
       swipe_up: '`'
     - click: w
       long_click: '{'
+      swipe_down: '2'
       swipe_up: '{'
     - click: e
       long_click: '}'
+      swipe_down: '3'
       swipe_up: '}'
     - click: r
       long_click: '['
+      swipe_down: '4'
       swipe_up: '['
     - click: t
       long_click: ']'
+      swipe_down: '5'
       swipe_up: ']'
     - click: y
       long_click: '%'
+      swipe_down: '6'
       swipe_up: '%'
     - click: u
       long_click: =
+      swipe_down: '7'
       swipe_up: =
     - click: i
       long_click: '|'
-      swipe_down: lua_music
+      swipe_down: '8'
       swipe_up: '|'
     - click: o
       long_click: ^
+      swipe_down: '9'
       swipe_up: ^
     - click: p
       long_click: \
-      swipe_down: end
+      swipe_down: '0'
       swipe_up: \
     - width: 5
     - click: a
@@ -547,6 +554,7 @@ preset_keyboards:
       width: 15
     - click: z
       long_click: '*'
+      swipe_down: home
       swipe_up: '*'
     - click: x
       long_click: '"'
@@ -571,7 +579,7 @@ preset_keyboards:
       swipe_up: '!'
     - click: m
       long_click: '?'
-      swipe_down: ascii_mode_switch
+      swipe_down: end
       swipe_up: '?'
     - click: back_space_2
       swipe_down: delete_line
@@ -654,36 +662,43 @@ preset_keyboards:
     keys:
     - click: q
       long_click: '`'
-      swipe_down: home
+      swipe_down: '1'
       swipe_up: '`'
     - click: w
       long_click: '{'
+      swipe_down: '2'
       swipe_up: '{'
     - click: e
       long_click: '}'
+      swipe_down: '3'
       swipe_up: '}'
     - click: r
       long_click: '['
+      swipe_down: '4'
       swipe_up: '['
     - click: t
       long_click: ']'
+      swipe_down: '5'
       swipe_up: ']'
     - click: y
       long_click: '%'
+      swipe_down: '6'
       swipe_up: '%'
     - click: u
       long_click: =
+      swipe_down: '7'
       swipe_up: =
     - click: i
       long_click: '|'
-      swipe_down: lua_music
+      swipe_down: '8'
       swipe_up: '|'
     - click: o
       long_click: ^
+      swipe_down: '9'
       swipe_up: ^
     - click: p
       long_click: \
-      swipe_down: end
+      swipe_down: '0'
       swipe_up: \
     - width: 5
     - click: a
@@ -732,6 +747,7 @@ preset_keyboards:
       width: 15
     - click: z
       long_click: '*'
+      swipe_down: home
       swipe_up: '*'
     - click: x
       long_click: '"'
@@ -756,7 +772,7 @@ preset_keyboards:
       swipe_up: '!'
     - click: m
       long_click: '?'
-      swipe_down: ascii_mode_switch
+      swipe_down: end
       swipe_up: '?'
     - click: back_space_2
       swipe_down: delete_line
@@ -855,36 +871,43 @@ preset_keyboards:
     keys:
     - click: q
       long_click: '`'
-      swipe_down: home
+      swipe_down: '1'
       swipe_up: '`'
     - click: w
       long_click: '{'
+      swipe_down: '2'
       swipe_up: '{'
     - click: e
       long_click: '}'
+      swipe_down: '3'
       swipe_up: '}'
     - click: r
       long_click: '['
+      swipe_down: '4'
       swipe_up: '['
     - click: t
       long_click: ']'
+      swipe_down: '5'
       swipe_up: ']'
     - click: y
       long_click: '%'
+      swipe_down: '6'
       swipe_up: '%'
     - click: u
       long_click: =
+      swipe_down: '7'
       swipe_up: =
     - click: i
       long_click: '|'
-      swipe_down: lua_music
+      swipe_down: '8'
       swipe_up: '|'
     - click: o
       long_click: ^
+      swipe_down: '9'
       swipe_up: ^
     - click: p
       long_click: \
-      swipe_down: end
+      swipe_down: '0'
       swipe_up: \
     - width: 0
     - click: a
@@ -934,6 +957,7 @@ preset_keyboards:
       width: 15
     - click: z
       long_click: '*'
+      swipe_down: home
       swipe_up: '*'
     - click: x
       long_click: '"'
@@ -958,7 +982,7 @@ preset_keyboards:
       swipe_up: '!'
     - click: m
       long_click: '?'
-      swipe_down: ascii_mode_switch
+      swipe_down: end
       swipe_up: '?'
     - click: back_space_2
       swipe_down: delete_line
@@ -1017,36 +1041,43 @@ preset_keyboards:
     keys:
     - click: q
       long_click: '`'
-      swipe_down: home
+      swipe_down: '1'
       swipe_up: '`'
     - click: w
       long_click: '{'
+      swipe_down: '2'
       swipe_up: '{'
     - click: e
       long_click: '}'
+      swipe_down: '3'
       swipe_up: '}'
     - click: r
       long_click: '['
+      swipe_down: '4'
       swipe_up: '['
     - click: t
       long_click: ']'
+      swipe_down: '5'
       swipe_up: ']'
     - click: y
       long_click: '%'
+      swipe_down: '6'
       swipe_up: '%'
     - click: u
       long_click: =
+      swipe_down: '7'
       swipe_up: =
     - click: i
       long_click: '|'
-      swipe_down: lua_music
+      swipe_down: '8'
       swipe_up: '|'
     - click: o
       long_click: ^
+      swipe_down: '9'
       swipe_up: ^
     - click: p
       long_click: \
-      swipe_down: end
+      swipe_down: '0'
       swipe_up: \
     - width: 0
     - click: a
@@ -1096,6 +1127,7 @@ preset_keyboards:
       width: 15
     - click: z
       long_click: '*'
+      swipe_down: home
       swipe_up: '*'
     - click: x
       long_click: '"'
@@ -1120,7 +1152,7 @@ preset_keyboards:
       swipe_up: '!'
     - click: m
       long_click: '?'
-      swipe_down: ascii_mode_switch
+      swipe_down: end
       swipe_up: '?'
     - click: back_space_2
       swipe_down: delete_line
