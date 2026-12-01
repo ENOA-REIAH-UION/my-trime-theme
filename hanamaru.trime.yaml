@@ -599,6 +599,8 @@ preset_keyboards:
       key_text_size: 20
       label_symbol: ' '
       long_click: liquid_keyboard_switch
+      swipe_down: ctrl_L
+      swipe_up: ctrl_L2
     - click: space
       swipe_down: down
       swipe_left: left
@@ -610,6 +612,8 @@ preset_keyboards:
       swipe_up: slash
     - click: period
       label: ' 。'
+      swipe_down: alt_L
+      swipe_up: alt_L2
     - click: return
       composing: candidate_4
       key_back_color: background_enter
@@ -793,6 +797,8 @@ preset_keyboards:
       key_text_size: 20
       label_symbol: ' '
       long_click: liquid_keyboard_switch
+      swipe_down: ctrl_L
+      swipe_up: ctrl_L2
     - click: space
       swipe_down: down
       swipe_left: left
@@ -805,6 +811,8 @@ preset_keyboards:
     - click: period
       composing: ''
       label: ' 。'
+      swipe_down: alt_L
+      swipe_up: alt_L2
     - click: return
       composing: ''
       key_back_color: background_enter
@@ -1003,6 +1011,8 @@ preset_keyboards:
       key_text_size: 20
       label_symbol: ' '
       long_click: liquid_keyboard_switch
+      swipe_down: ctrl_L
+      swipe_up: ctrl_L2
     - click: space
       swipe_down: down
       swipe_left: left
@@ -1015,6 +1025,8 @@ preset_keyboards:
     - click: period
       composing: ''
       label: ' 。'
+      swipe_down: alt_L
+      swipe_up: alt_L2
     - click: return
       composing: ''
       key_back_color: background_enter
@@ -1172,6 +1184,8 @@ preset_keyboards:
       key_text_size: 20
       label_symbol: ' '
       long_click: liquid_keyboard_switch
+      swipe_down: ctrl_L
+      swipe_up: ctrl_L2
     - click: space
       swipe_down: down
       swipe_left: left
@@ -1183,6 +1197,8 @@ preset_keyboards:
       swipe_up: slash
     - click: period
       label: ' 。'
+      swipe_down: alt_L
+      swipe_up: alt_L2
     - click: return
       composing: '8'
       key_back_color: background_enter
