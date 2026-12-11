@@ -57,6 +57,24 @@ let custom = fun base =>
               ]
         }
         & base.preset_keyboards.default,
+
+      lxsy = { import_preset = "lxsy_default" },
+      lxsy_default =
+        {
+          keys | priority 1 =
+            patch
+              base.preset_keyboards.default.keys
+              [
+                { index = 10, patch = { width | priority 1 = 0 } },
+                { after = 19, click = ";" },
+                { index = 20, patch = { width | priority 1 = 0 } },
+                { index = 30, patch = { composing | priority 1 = "2" } },
+                { index = 32, patch = { composing | priority 1 = "'" } },
+                { index = 34, patch = { composing | priority 1 = "" } },
+                { index = 36, patch = { composing | priority 1 = "3" } },
+              ]
+        }
+        & base.preset_keyboards.default,
     },
   }
 in
@@ -739,7 +757,7 @@ let base = {
     liquid_back_space = back_space & { label | priority 1 = "删除" },
     liquid_return = space_2 & { label | priority 1 = "空格" },
     # emoji_window 非主分支参数
-    emoji_window = { label = "emoji", send = "FUNCTION", command = "emoji_window"},
+    emoji_window = { label = "emoji", send = "FUNCTION", command = "emoji_window" },
     menu_keyboard = { label = "菜单", send = "FUNCTION", command = "menu_keyboard" },
     ascii_mode_switch = { toggle = "ascii_mode", functional = false, send = "SWITCH_CHARSET", states = ["ic@web", "ic@web"] },
     date = { label = "日期", send = "FUNCTION", command = "date", option = "yyyy-MM-dd" },
