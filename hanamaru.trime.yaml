@@ -954,7 +954,7 @@ preset_keyboards:
       swipe_up: clear_all
       width: 15
     - click: keyboard_number
-      composing: '2'
+      composing: /
       swipe_down: theme_settings
       swipe_up: liquid_keyboard_ascii
       width: 15
@@ -982,7 +982,7 @@ preset_keyboards:
       swipe_down: alt_L
       swipe_up: alt_L2
     - click: return
-      composing: '3'
+      composing: ''''
       key_back_color: background_enter
       key_text_color: text_enter
       label_symbol: ' '

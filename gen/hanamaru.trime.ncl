@@ -68,10 +68,10 @@ let custom = fun base =>
                 { index = 10, patch = { width | priority 1 = 0 } },
                 { after = 19, click = ";" },
                 { index = 20, patch = { width | priority 1 = 0 } },
-                { index = 30, patch = { composing | priority 1 = "2" } },
+                { index = 30, patch = { composing | priority 1 = "/" } },
                 { index = 32, patch = { composing | priority 1 = "'" } },
                 { index = 34, patch = { composing | priority 1 = "" } },
-                { index = 36, patch = { composing | priority 1 = "3" } },
+                { index = 36, patch = { composing | priority 1 = "'" } },
               ]
         }
         & base.preset_keyboards.default,
